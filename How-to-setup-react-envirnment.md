@@ -16,4 +16,6 @@ Step3 - Install DOM | npm i react react-dom
 Step4 - Install WebPack | npm i webpack webpack-cli
 Step5 - Install Babel | npm i babel-loader @babel/core @babel/node @babel/preset-env @babel/preset-react
 Step6 - Install Jest | npm i -D jest babel-jest react-test-renderer
-and other development depnedencies
+and other development dependencies
+
+Bug fix - changed script values  "dev:server": "nodemon --exec babel-node src/server/server.js --ignore dist/" to "dev:server": "nodemon --exec npx babel-node src/server/server.js --ignore dist/"
